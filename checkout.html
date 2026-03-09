@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="EPIC SANA - Sistema de Pagamento">
+    <meta name="keywords" content="EPIC SANA, Pagamento, Checkout, Hotel">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Pagamento - EPIC SANA Hotel Luanda</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cabin:400,500,600,700&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="css/flaticon.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="css/jquery-ui.min.css" type="text/css">
+    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="stylesheet" href="css/interactive-styles.css" type="text/css">
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header Section Begin -->
+    <header class="header-section">
+        <div class="top-nav">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <ul class="tn-left">
+                            <li><i class="fa fa-phone"></i> +351 212 468 688</li>
+                            <li><i class="fa fa-envelope"></i> reservations@sanahotels.com</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="tn-right">
+                            <a href="./booking.html" class="bk-btn">Voltar para Reserva</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-2">
+                        <div class="logo">
+                            <a href="./index.html">
+                                <img src="img/logo.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-10">
+                        <div class="nav-menu">
+                            <nav class="mainmenu">
+                                <ul>
+                                    <li><a href="./index.html">Início</a></li>
+                                    <li><a href="./rooms.html">Serviços</a></li>
+                                    <li><a href="./about-us.html">Sobre nós</a></li>
+                                    <li><a href="./blog.html">Blog</a></li>
+                                    <li class="active"><a href="./checkout.html">Pagamento</a></li>
+                                    <li><a href="./contact.html">Contacto</a></li>
+                                </ul>
+                            </nav>
+                            <div class="nav-right search-switch">
+                                <i class="icon_search"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Breadcrumb Section Begin -->
+    <div class="breadcrumb-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumb-text">
+                        <h2>Processamento de Pagamento</h2>
+                        <div class="bt-option">
+                            <a href="./index.html">Início</a>
+                            <span>Checkout</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb Section End -->
+
+    <!-- Checkout Section Begin -->
+    <section class="checkout-section spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="checkout-form-container">
+                        <h2>Informações de Pagamento</h2>
+                        <p class="subtitle">Escolha seu método de pagamento preferido</p>
+
+                        <!-- Payment Methods -->
+                        <div class="payment-methods">
+                            <div class="method-option">
+                                <input type="radio" name="payment-method" id="card" value="card" checked>
+                                <label for="card" class="method-label">
+                                    <i class="fa fa-credit-card"></i>
+                                    <span>Cartão de Crédito/Débito</span>
+                                </label>
+                            </div>
+
+                            <div class="method-option">
+                                <input type="radio" name="payment-method" id="bank" value="bank">
+                                <label for="bank" class="method-label">
+                                    <i class="fa fa-university"></i>
+                                    <span>Transferência Bancária (Angola)</span>
+                                </label>
+                            </div>
+
+                            <div class="method-option">
+                                <input type="radio" name="payment-method" id="mobile" value="mobile">
+                                <label for="mobile" class="method-label">
+                                    <i class="fa fa-mobile"></i>
+                                    <span>Carteira Mobile (M-Pesa, Unitel Money)</span>
+                                </label>
+                            </div>
+
+                            <div class="method-option">
+                                <input type="radio" name="payment-method" id="paypal" value="paypal">
+                                <label for="paypal" class="method-label">
+                                    <i class="fa fa-paypal"></i>
+                                    <span>PayPal</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Card Payment Form -->
+                        <div id="card-form" class="payment-form active">
+                            <h4>Detalhes do Cartão</h4>
+                            <form>
+                                <div class="form-group">
+                                    <label for="card-name">Nome no Cartão:</label>
+                                    <input type="text" id="card-name" placeholder="Nome como aparece no cartão" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="card-number">Número do Cartão:</label>
+                                    <input type="text" id="card-number" placeholder="0000 0000 0000 0000" maxlength="19" required>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <label for="card-expiry">Validade (MM/AA):</label>
+                                            <input type="text" id="card-expiry" placeholder="12/25" maxlength="5" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <label for="card-cvv">CVV:</label>
+                                            <input type="text" id="card-cvv" placeholder="123" maxlength="4" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <label class="checkbox-option">
+                                    <input type="checkbox" checked>
+                                    <span>Guardar dados do cartão para próximas compras</span>
+                                </label>
+                            </form>
+                        </div>
+
+                        <!-- Bank Transfer Form -->
+                        <div id="bank-form" class="payment-form hidden">
+                            <h4>Detalhes da Transferência Bancária</h4>
+                            <div class="bank-info">
+                                <p><strong>Banco:</strong> Banco Angolano de Investimento (BAI)</p>
+                                <p><strong>Titulação da Conta:</strong> EPIC SANA HOTEL LUANDA, LDA</p>
+                                <p><strong>IBAN:</strong> AO06.0044.5000.2050.0471.1234</p>
+                                <p><strong>SWIFT:</strong> BAIDAOLUANDA</p>
+                                <p><strong>Referência:</strong> <span class="highlight">BOOKING-12345</span></p>
+                                <p class="info-text"><i class="fa fa-info-circle"></i> Após efetuar a transferência, envie o comprovante por email para confirmação imediata.</p>
+                            </div>
+                        </div>
+
+                        <!-- Mobile Money Form -->
+                        <div id="mobile-form" class="payment-form hidden">
+                            <h4>Carteira Mobile</h4>
+                            <form>
+                                <div class="form-group">
+                                    <label for="mobile-provider">Operadora:</label>
+                                    <select id="mobile-provider" required>
+                                        <option value="">Selecione uma operadora</option>
+                                        <option value="mpesa">M-Pesa (Vodafone)</option>
+                                        <option value="unitel">Unitel Money</option>
+                                        <option value="emola">E-Mola (Zap Zap)</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="mobile-number">Número de Telefone:</label>
+                                    <input type="tel" id="mobile-number" placeholder="+244 9xxxxxxxx" required>
+                                </div>
+
+                                <p class="info-text"><i class="fa fa-info-circle"></i> Receberá um SMS de confirmação com instruções para completar o pagamento.</p>
+                            </form>
+                        </div>
+
+                        <!-- PayPal Form -->
+                        <div id="paypal-form" class="payment-form hidden">
+                            <h4>PayPal</h4>
+                            <form>
+                                <div class="form-group">
+                                    <label for="paypal-email">Email PayPal:</label>
+                                    <input type="email" id="paypal-email" placeholder="seu.email@paypal.com" required>
+                                </div>
+                                <p class="info-text"><i class="fa fa-info-circle"></i> Será redirecionado para o site seguro do PayPal para completar o pagamento.</p>
+                            </form>
+                        </div>
+
+                        <!-- Coupon Code -->
+                        <div class="coupon-section">
+                            <h4>Tem um Código de Desconto?</h4>
+                            <div class="coupon-group">
+                                <input type="text" placeholder="Insira seu código promocional" id="coupon-code">
+                                <button type="button" id="apply-coupon" class="btn-apply">Aplicar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Summary -->
+                <div class="col-lg-4">
+                    <div class="checkout-summary">
+                        <h3>Resumo da Reserva</h3>
+                        
+                        <div class="summary-section">
+                            <h5>Detalhes da Hospedagem</h5>
+                            <div class="summary-item">
+                                <span>Tipo de Quarto:</span>
+                                <strong id="room-type">Quarto Duplo</strong>
+                            </div>
+                            <div class="summary-item">
+                                <span>Data de Entrada:</span>
+                                <strong id="check-in-date">15 de Março, 2026</strong>
+                            </div>
+                            <div class="summary-item">
+                                <span>Data de Saída:</span>
+                                <strong id="check-out-date">18 de Março, 2026</strong>
+                            </div>
+                            <div class="summary-item">
+                                <span>Número de Noites:</span>
+                                <strong id="nights">3 noites</strong>
+                            </div>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-section">
+                            <h5>Serviços Adicionais</h5>
+                            <div class="summary-item" id="breakfast-item" style="display: none;">
+                                <span>Café da Manhã:</span>
+                                <strong>+105.000 AOA</strong>
+                            </div>
+                            <div class="summary-item" id="parking-item" style="display: none;">
+                                <span>Estacionamento:</span>
+                                <strong>+45.000 AOA</strong>
+                            </div>
+                            <div class="summary-item" id="transfer-item" style="display: none;">
+                                <span>Transferência Aeroporto:</span>
+                                <strong>+45.000 AOA</strong>
+                            </div>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-section">
+                            <div class="summary-item">
+                                <span>Subtotal:</span>
+                                <strong id="subtotal">597.000 AOA</strong>
+                            </div>
+                            <div class="summary-item">
+                                <span>Imposto (5%):</span>
+                                <strong id="tax">29.850 AOA</strong>
+                            </div>
+                            <div class="summary-item discount" id="discount-section" style="display: none;">
+                                <span>Desconto:</span>
+                                <strong id="discount-amount">-0 AOA</strong>
+                            </div>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-total">
+                            <div class="summary-item">
+                                <span>Total a Pagar:</span>
+                                <strong id="total-amount">626.850 AOA</strong>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="primary-btn full-width" id="submit-payment">Confirmar Pagamento</button>
+
+                        <div class="payment-security">
+                            <p><i class="fa fa-lock"></i> Pagamento 100% Seguro com Encriptação SSL</p>
+                            <p><i class="fa fa-shield"></i> Seus dados estão protegidos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Checkout Section End -->
+
+    <!-- Footer Section Begin -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-text">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="ft-about">
+                            <div class="logo">
+                                <a href="#">
+                                    <img src="img/footer-logo.png" alt="">
+                                </a>
+                            </div>
+                            <p>EPIC SANA Hotel Luanda<br /> Angola / África</p>
+                            <div class="fa-social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-tripadvisor"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                                <a href="#"><i class="fa fa-youtube-play"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 offset-lg-1">
+                        <div class="ft-contact">
+                            <h6>Contacte-nos</h6>
+                            <ul>
+                                <li><i class="fa fa-phone"></i> +351 212 468 688</li>
+                                <li><i class="fa fa-envelope"></i> reservations@sanahotels.com</li>
+                                <li><i class="fa fa-map-marker"></i> Luanda, Angola</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 offset-lg-1">
+                        <div class="ft-newslatter">
+                            <h6>Fique Actualizado</h6>
+                            <p>Recebendo as últimas notícias</p>
+                            <form action="#" class="fn-form">
+                                <input type="text" placeholder="Email">
+                                <button type="submit"><i class="fa fa-send"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-option">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <ul>
+                            <li><a href="#">Contacto</a></li>
+                            <li><a href="#">Termos de uso</a></li>
+                            <li><a href="#">Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="co-text"><p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> Todos direitos reservados</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/interactive-features.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+
+</html>

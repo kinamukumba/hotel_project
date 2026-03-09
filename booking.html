@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="EPIC SANA - Sistema de Reserva">
+    <meta name="keywords" content="EPIC SANA, Reserva, Hotel, Luanda">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Reservar Quarto - EPIC SANA Hotel Luanda</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cabin:400,500,600,700&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="css/flaticon.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="css/jquery-ui.min.css" type="text/css">
+    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="stylesheet" href="css/interactive-styles.css" type="text/css">
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header Section Begin -->
+    <header class="header-section">
+        <div class="top-nav">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <ul class="tn-left">
+                            <li><i class="fa fa-phone"></i> +351 212 468 688</li>
+                            <li><i class="fa fa-envelope"></i> reservations@sanahotels.com</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="tn-right">
+                            <div class="top-social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-tripadvisor"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                            <a href="./booking.html" class="bk-btn">Reservar agora</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-2">
+                        <div class="logo">
+                            <a href="./index.html">
+                                <img src="img/logo.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-10">
+                        <div class="nav-menu">
+                            <nav class="mainmenu">
+                                <ul>
+                                    <li><a href="./index.html">Início</a></li>
+                                    <li><a href="./rooms.html">Serviços</a></li>
+                                    <li><a href="./about-us.html">Sobre nós</a></li>
+                                    <li><a href="./blog.html">Blog</a></li>
+                                    <li class="active"><a href="./booking.html">Reserva</a></li>
+                                    <li><a href="./contact.html">Contacto</a></li>
+                                </ul>
+                            </nav>
+                            <div class="nav-right search-switch">
+                                <i class="icon_search"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Breadcrumb Section Begin -->
+    <div class="breadcrumb-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumb-text">
+                        <h2>Reservar Quarto</h2>
+                        <div class="bt-option">
+                            <a href="./index.html">Início</a>
+                            <span>Reserva</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb Section End -->
+
+    <!-- Booking Section Begin -->
+    <section class="booking-section spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 offset-lg-2">
+                    <div class="booking-form-container">
+                        <h2>Detalhes da Sua Reserva</h2>
+                        <p class="subtitle">Preencha o formulário abaixo para reservar seu quarto no EPIC SANA Hotel Luanda</p>
+
+                        <form class="booking-form" id="bookingForm">
+                            <div class="form-section">
+                                <h4>Datas de Hospedagem</h4>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <label for="check-in">Data de Entrada:</label>
+                                            <input type="date" id="check-in" required>
+                                            <i class="icon_calendar"></i>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <label for="check-out">Data de Saída:</label>
+                                            <input type="date" id="check-out" required>
+                                            <i class="icon_calendar"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h4>Tipo de Acomodação</h4>
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <div class="room-selection">
+                                            <label class="room-option">
+                                                <input type="radio" name="room" value="duplo" required>
+                                                <span class="room-info">
+                                                    <strong>Quarto Duplo</strong> - 199.000,00 AOA/noite
+                                                    <small>30 m² | Máx. 2 pessoas | WiFi, TV, Ar Condicionado</small>
+                                                </span>
+                                            </label>
+                                            <label class="room-option">
+                                                <input type="radio" name="room" value="premium">
+                                                <span class="room-info">
+                                                    <strong>Quarto Premium</strong> - 259.000,00 AOA/noite
+                                                    <small>40 m² | Máx. 3 pessoas | WiFi, TV, Frigobar</small>
+                                                </span>
+                                            </label>
+                                            <label class="room-option">
+                                                <input type="radio" name="room" value="deluxe">
+                                                <span class="room-info">
+                                                    <strong>Quarto Deluxe</strong> - 198.000,00 AOA/noite
+                                                    <small>35 m² | Máx. 2 pessoas | WiFi, TV, Casa de Banho</small>
+                                                </span>
+                                            </label>
+                                            <label class="room-option">
+                                                <input type="radio" name="room" value="familiar">
+                                                <span class="room-info">
+                                                    <strong>Quarto Familiar</strong> - 299.000,00 AOA/noite
+                                                    <small>50 m² | Máx. 4 pessoas | WiFi, TV, Sala de Estar</small>
+                                                </span>
+                                            </label>
+                                            <label class="room-option">
+                                                <input type="radio" name="room" value="vista">
+                                                <span class="room-info">
+                                                    <strong>Quarto com Vista</strong> - 220.000,00 AOA/noite
+                                                    <small>38 m² | Máx. 2 pessoas | WiFi, TV, Varanda</small>
+                                                </span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h4>Informações Pessoais</h4>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <label for="name">Nome Completo:</label>
+                                            <input type="text" id="name" placeholder="Seu nome completo" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <label for="email">Email:</label>
+                                            <input type="email" id="email" placeholder="seu.email@exemplo.com" required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <label for="phone">Telefone:</label>
+                                            <input type="tel" id="phone" placeholder="+244 xxxxxxxxx" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <label for="nationality">Nacionalidade:</label>
+                                            <input type="text" id="nationality" placeholder="Seu país" required>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h4>Serviços Adicionais</h4>
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="breakfast" value="sim">
+                                            <span>Adicionar Café da Manhã (+35.000 AOA/noite)</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="parking" value="sim">
+                                            <span>Estacionamento Seguro (+15.000 AOA/dia)</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="spa" value="sim">
+                                            <span>Serviço de Spa (consultar preços)</span>
+                                        </label>
+                                        <label class="checkbox-option">
+                                            <input type="checkbox" name="transfer" value="sim">
+                                            <span>Transferência do Aeroporto (+45.000 AOA)</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h4>Solicitações Especiais</h4>
+                                <textarea placeholder="Tem alguma solicitação especial? (andar alto, próximo à piscina, etc.)" rows="4" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;"></textarea>
+                            </div>
+
+                            <div class="booking-summary">
+                                <div class="summary-item">
+                                    <span>Subtotal da Hospedagem:</span>
+                                    <strong id="subtotal">0,00 AOA</strong>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Serviços Adicionais:</span>
+                                    <strong id="additional">0,00 AOA</strong>
+                                </div>
+                                <div class="summary-item total">
+                                    <span>Total a Pagar:</span>
+                                    <strong id="total">0,00 AOA</strong>
+                                </div>
+                            </div>
+
+                            <div class="form-group checkbox-option">
+                                <input type="checkbox" id="terms" required>
+                                <span>Concordo com os <a href="#">Termos e Condições</a> de Reserva</span>
+                            </div>
+
+                            <div class="button-group">
+                                <button type="reset" class="btn-secondary">Limpar Formulário</button>
+                                <button type="submit" class="primary-btn">Continuar para Pagamento</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Booking Section End -->
+
+    <!-- Footer Section Begin -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-text">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="ft-about">
+                            <div class="logo">
+                                <a href="#">
+                                    <img src="img/footer-logo.png" alt="">
+                                </a>
+                            </div>
+                            <p>EPIC SANA Hotel Luanda<br /> Angola / África</p>
+                            <div class="fa-social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-tripadvisor"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                                <a href="#"><i class="fa fa-youtube-play"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 offset-lg-1">
+                        <div class="ft-contact">
+                            <h6>Contacte-nos</h6>
+                            <ul>
+                                <li><i class="fa fa-phone"></i> +351 212 468 688</li>
+                                <li><i class="fa fa-envelope"></i> reservations@sanahotels.com</li>
+                                <li><i class="fa fa-map-marker"></i> Luanda, Angola</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 offset-lg-1">
+                        <div class="ft-newslatter">
+                            <h6>Fique Actualizado</h6>
+                            <p>Recebendo as últimas notícias</p>
+                            <form action="#" class="fn-form">
+                                <input type="text" placeholder="Email">
+                                <button type="submit"><i class="fa fa-send"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-option">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <ul>
+                            <li><a href="#">Contacto</a></li>
+                            <li><a href="#">Termos de uso</a></li>
+                            <li><a href="#">Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="co-text"><p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> Todos direitos reservados</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/interactive-features.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+
+</html>
